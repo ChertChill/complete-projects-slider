@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="A selection of completed renovation projects." />
+		<title>Completed Projects</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Yeseva+One&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<main>
+			<section class="projects">
+				<div class="projects__inner">
+
+					<!-- details -->
+
+					<div class="projects__details">
+
+						<h1 class="projects__title" id="projects-title">
+							Completed<br>projects
+						</h1>
+
+						<div class="projects__intro">
+							Only a small part of the work performed by our company is presented on the site.
+							For 14 years on in the construction market we have made happy more than 1000 families
+						</div>
+
+						<!-- facts -->
+
+						<div class="projects__facts">
+
+							<div class="projects__fact">
+								<div class="projects__fact-label">City:</div>
+								<div class="projects__fact-value" id="project-city"></div>
+							</div>
+
+							<div class="projects__fact">
+								<div class="projects__fact-label">Apartment area:</div>
+								<div class="projects__fact-value" id="project-area"></div>
+							</div>
+
+							<div class="projects__fact">
+								<div class="projects__fact-label">Repair time:</div>
+								<div class="projects__fact-value" id="project-time"></div>
+							</div>
+
+							<div class="projects__fact">
+								<div class="projects__fact-label">Repair cost:</div>
+								<div class="projects__fact-value" id="project-cost"></div>
+							</div>
+
+						</div>
+
+						<!-- controls -->
+
+						<div class="projects__controls">
+							<button class="projects__arrow" id="previous-slide" type="button"></button>
+							<div class="projects__dots" role="group"></div>
+							<button class="projects__arrow" id="next-slide" type="button"></button>
+						</div>
+
+					</div>
+
+					<!-- tabs and images -->
+
+					<div class="projects__visual">
+						<nav class="projects__tabs"></nav>
+						<div class="projects__image-wrap"></div>
+					</div>
+
+				</div>
+			</section>
+		</main>
+	</body>
+</html>

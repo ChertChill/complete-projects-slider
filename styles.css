@@ -1,0 +1,325 @@
+:root {
+	color-scheme: dark;
+	background: #131313;
+
+	font-family: "Nunito Sans", Arial, sans-serif;
+	font-synthesis: none;
+	color: #fff;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	min-width: 320px;
+	margin: 0;
+}
+
+button,
+a {
+	-webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+	outline: 2px solid #e3b873;
+	outline-offset: 5px;
+}
+
+
+
+/* -- projects -- */
+
+.projects {
+	min-height: 100vh;
+	background: #131313;
+}
+
+.projects__inner {
+	display: grid;
+	grid-template-columns: minmax(0, 442px) minmax(0, 679px);
+	gap: 50px;
+
+	width: min(1171px, calc(100% - 80px));
+	margin: 0 auto;
+}
+
+
+
+/* -- details -- */
+
+.projects__details {
+	min-width: 0;
+	padding-top: 176px;
+}
+
+.projects__title,
+.projects__fact-label,
+.projects__tab {
+	font-family: "Yeseva One", Georgia, serif;
+	font-weight: 400;
+	text-transform: uppercase;
+}
+
+.projects__title {
+	margin: 0;
+	width: fit-content;
+
+	display: flex;
+	align-items: flex-end;
+	gap: 16px;
+
+	font-size: 27px;
+	line-height: 140%;
+	letter-spacing: -0.07em;
+	color: #e3b873;
+}
+
+.projects__title::after {
+	content: "";
+
+	display: block;
+	width: 92px;
+	height: 1px;
+	margin-bottom: 18px;
+	background: #e3b873;
+}
+
+.projects__intro {
+	margin-top: 25px;
+	max-width: 442px;
+
+	font-size: 14px;
+	line-height: 190%;
+}
+
+
+
+/* -- facts -- */
+
+.projects__facts {
+	margin: 47px 0 0;
+
+	display: grid;
+	grid-template-columns: 156px 1fr;
+	gap: 34px;
+}
+
+.projects__fact-label {
+	margin-bottom: 9px;
+
+	font-size: 18px;
+	line-height: 140%;
+	color: #e3b873;
+}
+
+.projects__fact-value {
+	font-size: 13px;
+	line-height: 160%;
+}
+
+
+
+/* -- controls -- */
+
+.projects__controls {
+	margin-top: 82px;
+
+	display: flex;
+	align-items: center;
+	gap: 30px;
+}
+
+.projects__arrow {
+	cursor: pointer;
+
+	width: 42px;
+	height: 14px;
+	padding: 0;
+	border: 0;
+	background: transparent url("assets/arrow.svg") center / 42px 14px no-repeat;
+}
+
+.projects__arrow:hover,
+.projects__arrow:focus-visible {
+	background-image: url("assets/arrow-hover.svg");
+}
+
+#next-slide {
+	transform: scaleX(-1);
+}
+
+.projects__dots {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.projects__dot {
+	cursor: pointer;
+
+	width: 10px;
+	height: 10px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #5a5a5a;
+}
+
+.projects__dot:hover,
+.projects__dot.is-active {
+	background: #fff;
+}
+
+
+
+/* -- tabs and images -- */
+
+.projects__visual {
+	min-width: 0;
+	padding-top: 107px;
+}
+
+.projects__tabs {
+	white-space: nowrap;
+
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: flex-start;
+	gap: 24px 60px;
+}
+
+.projects__tab {
+	padding-bottom: 6px;
+	border-bottom: 1px solid transparent;
+
+	font-size: 14px;
+	line-height: 120%;
+	text-decoration: none;
+	color: #FFFFFF4D;
+}
+
+.projects__tab:hover,
+.projects__tab.is-active {
+	border-bottom-color: #E3B873;
+	color: #E3B873;
+}
+
+.projects__image-wrap {
+	margin-top: 45px;
+
+	width: 100%;
+	aspect-ratio: 679 / 482;
+	overflow: hidden;
+}
+
+.projects__image {
+	margin-left: -4.42%;
+
+	display: block;
+	width: 108.84%;
+	height: auto;
+}
+
+
+
+/* -- mobile -- */
+
+@media (max-width: 760px) {
+
+	.projects__inner {
+		display: flex;
+		flex-direction: column;
+		gap: 0;
+
+		width: min(540px, calc(100% - 40px));
+		padding: 48px 0 64px;
+	}
+
+	.projects__details,
+	.projects__visual {
+		display: contents;
+	}
+
+
+
+	/* -- details -- */
+
+	.projects__title {
+		order: 1;
+
+		display: block;
+		font-size: 25px;
+	}
+
+	.projects__title::after {
+		display: inline-block;
+		margin: 0 0 8px 14px;
+	}
+
+	.projects__intro {
+		order: 2;
+		margin-top: 22px;
+	}
+
+
+
+	/* -- facts -- */
+
+	.projects__facts {
+		order: 5;
+		margin-top: 24px;
+
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 24px 18px;
+	}
+
+	.projects__fact-label {
+		margin-bottom: 8px;
+		font-size: 14px;
+	}
+
+
+
+	/* -- controls -- */
+
+	.projects__controls {
+		order: 6;
+		margin-top: 32px;
+
+		justify-content: center;
+		gap: 24px;
+	}
+
+	.projects__arrow {
+		width: 44px;
+		height: 44px;
+	}
+
+
+
+	/* -- tabs and images -- */
+
+	.projects__tabs {
+		order: 3;
+		overflow-x: auto;
+
+		margin-top: 32px;
+		width: 100%;
+
+		justify-content: flex-start;
+		gap: 24px;
+	}
+
+	.projects__tab {
+		flex: 0 0 auto;
+		font-size: 12px;
+	}
+
+	.projects__image-wrap {
+		order: 4;
+		margin-top: 20px;
+	}
+
+}
